@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="دعوة رسمية - إطلاق مشروع كاشير عكرمة وتكريم خريجي ومعلمي برنامج بيتك">
+    <title>دعوة رسمية | إطلاق كاشير عكرمة وتكريم خريجي بيتك</title>
+    
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&family=Tajawal:wght@300;400;500;700;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* ============================
+           CSS VARIABLES (Light/Dark)
+           ============================ */
+        :root {
+            --primary-color: #1a3a8f;          /* Royal Blue */
+            --primary-light: #2e5cc7;
+            --gold-color: #d4a017;              /* Elegant Gold */
+            --gold-light: #f0c850;
+            --gold-dark: #b8860b;
+            --bg-color: #f7f8fc;
+            --bg-secondary: #ffffff;
+            --bg-card: #ffffff;
+            --text-color: #1a2138;
+            --text-muted: #5a6378;
+            --border-color: #e3e7f0;
+            --shadow-light: 0 10px 40px rgba(26, 58, 143, 0.08);
+            --shadow-medium: 0 15px 50px rgba(26, 58, 143, 0.15);
+            --shadow-strong: 0 20px 60px rgba(26, 58, 143, 0.25);
+            --gradient-primary: linear-gradient(135deg, #1a3a8f 0%, #2e5cc7 100%);
+            --gradient-gold: linear-gradient(135deg, #d4a017 0%, #f0c850 100%);
+            --gradient-bg: linear-gradient(135deg, #f7f8fc 0%, #e8edf7 100%);
+        }
+
+        [data-theme="dark"] {
+            --primary-color: #4a7dff;
+            --primary-light: #6b95ff;
+            --gold-color: #f0c850;
+            --gold-light: #ffd970;
+            --gold-dark: #d4a017;
+            --bg-color: #0a0e1a;
+            --bg-secondary: #131826;
+            --bg-card: #1a2138;
+            --text-color: #eef1f8;
+            --text-muted: #a0a8bd;
+            --border-color: #2a3450;
+            --shadow-light: 0 10px 40px rgba(0, 0, 0, 0.3);
+            --shadow-medium: 0 15px 50px rgba(0, 0, 0, 0.4);
+            --shadow-strong: 0 20px 60px rgba(0, 0, 0, 0.5);
+            --gradient-primary: linear-gradient(135deg, #1a3a8f 0%, #4a7dff 100%);
+            --gradient-gold: linear-gradient(135deg, #d4a017 0%, #ffd970 100%);
+            --gradient-bg: linear-gradient(135deg, #0a0e1a 0%, #131826 100%);
+        }
+
+        /* ============================
+           GLOBAL RESET
+           ============================ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Cairo', 'Tajawal', sans-serif;
+            background: var(--gradient-bg);
+            color: var(--text-color);
+            line-height: 1.8;
+            min-height: 100vh;
+            overflow-x: hidden;
+            transition: background 0.5s ease, color 0.5s ease;
+        }
+
+        /* Decorative pattern overlay */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(212, 160, 23, 0.04) 0%, transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(26, 58, 143, 0.04) 0%, transparent 40%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* ============================
+           DARK MODE TOGGLE
+           ============================ */
+        .theme-toggle {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            border: 2px solid var(--gold-color);
+            background: var(--bg-card);
+            color: var(--gold-color);
+            cursor: pointer;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-medium);
+            transition: all 0.4s ease;
+        }
+
+        .theme-toggle:hover {
+            transform: rotate(180deg) scale(1.1);
+            background: var(--gold-color);
+            color: var(--bg-card);
+        }
+
+        /* ============================
+           CONTAINER
+           ============================ */
+        .container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ============================
+           BISMILLAH BANNER
+           ============================ */
+        .bismillah {
+            text-align: center;
+            font-family: 'Amiri', serif;
+            font-size: clamp(1.6rem, 4vw, 2.5rem);
+            color: var(--gold-color);
+            margin-bottom: 30px;
+            padding: 20px;
+            font-weight: 700;
+            text-shadow: 0 2px 10px rgba(212, 160, 23, 0.2);
+        }
+
+        /* ============================
+           HEADER / HERO SECTION
+           ============================ */
+        .hero {
+            background: var(--gradient-primary);
+            border-radius: 25px;
+            padding: 60px 40px;
+            text-align: center;
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow-strong);
+            margin-bottom: 50px;
+            border: 3px solid var(--gold-color);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 160, 23, 0.15) 0%, transparent 60%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--gradient-gold);
+            color: #1a2138;
+            padding: 8px 25px;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+            box-shadow: 0 5px 15px rgba(212, 160, 23, 0.4);
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            line-height: 1.3;
+        }
+
+        .hero h2 {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            font-weight: 400;
+            color: var(--gold-light);
+            line-height: 1.7;
+        }
+
+        .hero h2 strong {
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 25px 0;
+        }
+
+        .divider .line {
+            height: 2px;
+            width: 80px;
+            background: var(--gold-color);
+        }
+
+        .divider .icon {
+            color: var(--gold-color);
+            margin: 0 15px;
+            font-size: 1.3rem;
+        }
+
+        /* ============================
+           SECTION CARDS
+           ============================ */
+        .section-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 35px;
+            box-shadow: var(--shadow-light);
+            border-right: 5px solid var(--gold-color);
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(40px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-card.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .section-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-gold);
+            opacity: 0.05;
+            border-radius: 50%;
+            transform: translate(50%, -50%);
+        }
+
+        .section-title {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .icon-box {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            color: var(--gold-light);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            box-shadow: 0 5px 15px rgba(26, 58, 143, 0.3);
+        }
+
+        .section-card p {
+            font-size: 1.1rem;
+            color: var(--text-color);
+            line-height: 2;
+        }
+
+        /* ============================
+           EVENT DETAILS GRID
+           ============================ */
+        .details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .detail-item {
+            background: var(--bg-secondary);
+            border: 2px solid var(--border-color);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .detail-item:hover {
+            border-color: var(--gold-color);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .detail-item .icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            color: var(--gold-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 15px;
+            box-shadow: 0 8px 20px rgba(26, 58, 143, 0.25);
+        }
+
+        .detail-item .label {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .detail-item .value {
+            font-size: 1.2rem;
+            color: var(--text-color);
+            font-weight: 700;
+        }
+
+        /* ============================
+           MAP BUTTON
+           ============================ */
+        .map-button-wrapper {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .map-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--gradient-gold);
+            color: #1a2138;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 10px 30px rgba(212, 160, 23, 0.4);
+            transition: all 0.4s ease;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .map-button:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(212, 160, 23, 0.5);
+        }
+
+        .map-button i {
+            font-size: 1.3rem;
+        }
+
+        /* ============================
+           AGENDA / TIMELINE
+           ============================ */
+        .organizer-tag {
+            display: inline-block;
+            background: var(--gradient-primary);
+            color: var(--gold-light);
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(26, 58, 143, 0.25);
+        }
+
+        .agenda-list {
+            list-style: none;
+            counter-reset: agenda;
+        }
+
+        .agenda-item {
+            counter-increment: agenda;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 20px;
+            background: var(--bg-secondary);
+            border-radius: 15px;
+            margin-bottom: 15px;
+            border: 2px solid var(--border-color);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .agenda-item:hover {
+            border-color: var(--gold-color);
+            transform: translateX(-8px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .agenda-number {
+            min-width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            color: var(--gold-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(26, 58, 143, 0.3);
+        }
+
+        .agenda-number::before {
+            content: counter(agenda);
+        }
+
+        .agenda-content h4 {
+            font-size: 1.15rem;
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .agenda-content p {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        /* ============================
+           CLOSING SECTION
+           ============================ */
+        .closing {
+            background: var(--gradient-primary);
+            color: #fff;
+            border-radius: 25px;
+            padding: 50px 40px;
+            text-align: center;
+            box-shadow: var(--shadow-strong);
+            border: 3px solid var(--gold-color);
+            margin-bottom: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .closing::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background: radial-gradient(circle at top right, rgba(212, 160, 23, 0.2), transparent 60%);
+        }
+
+        .closing-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .closing h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: var(--gold-light);
+        }
+
+        .closing h4 {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            font-weight: 600;
+            margin-bottom: 25px;
+            color: #fff;
+        }
+
+        .closing-message {
+            font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+            line-height: 2;
+            margin: 20px 0;
+        }
+
+        .closing-message .highlight {
+            color: var(--gold-light);
+            font-weight: 700;
+        }
+
+        /* ============================
+           RSVP FORM
+           ============================ */
+        .rsvp-section {
+            background: var(--bg-card);
+            border-radius: 25px;
+            padding: 50px 40px;
+            box-shadow: var(--shadow-medium);
+            border-top: 5px solid var(--gold-color);
+        }
+
+        .rsvp-title {
+            text-align: center;
+            font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+            color: var(--primary-color);
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .rsvp-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            font-size: 1.05rem;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            color: var(--text-color);
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+
+        .form-group label i {
+            color: var(--gold-color);
+            margin-left: 8px;
+        }
+
+        .form-group input[type="text"],
+        .form-group input[type="email"] {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            font-size: 1.05rem;
+            font-family: inherit;
+            background: var(--bg-secondary);
+            color: var(--text-color);
+            transition: all 0.3s ease;
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group input[type="email"]:focus {
+            outline: none;
+            border-color: var(--gold-color);
+            box-shadow: 0 0 0 4px rgba(212, 160, 23, 0.15);
+        }
+
+        .radio-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .radio-option {
+            position: relative;
+        }
+
+        .radio-option input[type="radio"] {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .radio-option label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 18px 20px;
+            background: var(--bg-secondary);
+            border: 2px solid var(--border-color);
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            margin-bottom: 0;
+        }
+
+        .radio-option label:hover {
+            border-color: var(--gold-color);
+            transform: translateY(-2px);
+        }
+
+        .radio-option input[type="radio"]:checked + label {
+            background: var(--gradient-primary);
+            color: #fff;
+            border-color: var(--gold-color);
+            box-shadow: 0 8px 20px rgba(26, 58, 143, 0.3);
+        }
+
+        .radio-option input[type="radio"]:checked + label i {
+            color: var(--gold-light);
+        }
+
+        .radio-option label i {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 18px;
+            background: var(--gradient-gold);
+            color: #1a2138;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            font-family: inherit;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 10px 30px rgba(212, 160, 23, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .submit-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 160, 23, 0.5);
+        }
+
+        .submit-button:active {
+            transform: translateY(0);
+        }
+
+        /* Success message */
+        .success-message {
+            display: none;
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: slideUp 0.5s ease;
+        }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ============================
+           FOOTER
+           ============================ */
+        .footer {
+            text-align: center;
+            padding: 40px 20px 20px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .footer .heart {
+            color: #e74c3c;
+            margin: 0 5px;
+        }
+
+        /* ============================
+           RESPONSIVE
+           ============================ */
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 15px;
+            }
+
+            .hero {
+                padding: 40px 25px;
+            }
+
+            .section-card,
+            .closing,
+            .rsvp-section {
+                padding: 30px 20px;
+            }
+
+            .agenda-item {
+                padding: 15px;
+                gap: 12px;
+            }
+
+            .agenda-number {
+                min-width: 40px;
+                height: 40px;
+                font-size: 1rem;
+            }
+
+            .theme-toggle {
+                width: 45px;
+                height: 45px;
+                font-size: 1.1rem;
+                top: 15px;
+                left: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .section-title {
+                font-size: 1.3rem;
+                gap: 10px;
+            }
+
+            .section-title .icon-box {
+                width: 40px;
+                height: 40px;
+                font-size: 1.1rem;
+            }
+
+            .radio-group {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Decorative ornament for sections */
+        .ornament {
+            text-align: center;
+            font-size: 1.5rem;
+            color: var(--gold-color);
+            margin: 20px 0;
+            letter-spacing: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Bismillah -->
+        <div class="bismillah animate-on-scroll">
+            بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+        </div>
+
+        <!-- Hero Section -->
+        <section class="hero animate-on-scroll">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fas fa-star"></i> دعوة رسمية</span>
+                <h1>إطلاق مشروع: كاشير عكرمة</h1>
+                <div class="divider">
+                    <span class="line"></span>
+                    <i class="fas fa-gem icon"></i>
+                    <span class="line"></span>
+                </div>
+                <h2>
+                    البرنامج المجاني لإدارة <strong>المبيعات والمخازن</strong>
+                    <br>
+                    — إنتاج <strong>مدرسة عكرمة</strong> —
+                </h2>
+                <p style="margin-top: 20px; font-size: 1.15rem; font-weight: 700; color: var(--gold-dark); line-height: 1.9;">
+                    تحت رعاية الأمين العام للتعليم المهني ومدير مديرية التربية للزرقاء الثانية
+                </p>
+            </div>
+        </section>
+
+        <!-- Graduates Honor Section -->
+        <section class="section-card animate-on-scroll">
+            <h2 class="section-title">
+                <span class="icon-box"><i class="fas fa-graduation-cap"></i></span>
+                تكريم الخريجين
+            </h2>
+            <p>
+                تتشرف إدارة المدرسة بتكريم <strong>الدفعة الأولى</strong> من خريجي برنامج: 
+                <strong style="color: var(--gold-dark);">بيتك — الأعمال وتكنولوجيا المعلومات</strong>
+                (المستوى الثالث — قسم الأعمال وقسم التكنولوجيا).
+            </p>
+        </section>
+
+        <!-- Teachers Honor Section -->
+        <section class="section-card animate-on-scroll">
+            <h2 class="section-title">
+                <span class="icon-box"><i class="fas fa-chalkboard-teacher"></i></span>
+                تكريم المعلمين
+            </h2>
+            <p>
+                تكريم معلمي برنامج <strong style="color: var(--gold-dark);">بيتك</strong> (التربية الثانية —
+                تقديراً لجهودهم في إعداد وتأهيل طلاب البرنامج، قسم الأعمال وقسم التكنولوجيا).
+            </p>
+        </section>
+
+        <!-- Event Details Section -->
+        <section class="section-card animate-on-scroll">
+            <h2 class="section-title">
+                <span class="icon-box"><i class="fas fa-calendar-alt"></i></span>
+                تفاصيل الفعالية
+            </h2>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <div class="icon"><i class="fas fa-calendar-day"></i></div>
+                    <div class="label">التاريخ</div>
+                    <div class="value">الاثنين ١١ مايو ٢٠٢٦</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon"><i class="fas fa-clock"></i></div>
+                    <div class="label">الوقت</div>
+                    <div class="value">١٠:٠٠ صباحاً</div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="label">المكان</div>
+                    <div class="value">مسرح بلدية الظليل</div>
+                </div>
+            </div>
+
+            <div class="map-button-wrapper">
+                <!-- 
+                    ضع رابط خرائط جوجل الخاص بك في الـ href أدناه
+                    Replace "#" with your Google Maps URL
+                    Example: href="https://maps.google.com/?q=YOUR_LOCATION"
+                -->
+                <a href="https://www.google.com/maps?q=%D9%85%D8%B3%D8%B1%D8%AD+%D8%A8%D9%84%D8%AF%D9%8A%D8%A9+%D8%A7%D9%84%D8%B8%D9%84%D9%8A%D9%84" target="_blank" class="map-button" id="mapBtn">
+                    <i class="fas fa-location-dot"></i>
+                    فتح الموقع على الخريطة
+                </a>
+            </div>
+        </section>
+
+        <!-- Agenda Section -->
+        <section class="section-card animate-on-scroll">
+            <h2 class="section-title">
+                <span class="icon-box"><i class="fas fa-list-check"></i></span>
+                الجدول والمحاور
+            </h2>
+
+            <div style="text-align: center;">
+                <span class="organizer-tag">
+                    <i class="fas fa-user-tie"></i>
+                    المنظّم: قسم الأعمال والتكنولوجيا
+                </span>
+            </div>
+
+            <h3 style="color: var(--primary-color); margin-bottom: 20px; font-size: 1.3rem;">
+                <i class="fas fa-bookmark" style="color: var(--gold-color);"></i>
+                محاور الفعالية:
+            </h3>
+
+            <ul class="agenda-list">
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>الكلمات الافتتاحية</h4>
+                        <p>إدارة المدرسة وممثلو القسمين</p>
+                    </div>
+                </li>
+
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>كلمات ضيوف الشرف</h4>
+                        <p>الأمين العام للتعليم المهني<br>مدير تربية الزرقاء الثانية</p>
+                    </div>
+                </li>
+
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>العرض التقني الحي</h4>
+                        <p>شرح مراحل التطوير ومزايا الكاشير</p>
+                    </div>
+                </li>
+
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>الإطلاق الرسمي</h4>
+                        <p>نشر البرنامج على موقع وزارة التربية والتعليم</p>
+                    </div>
+                </li>
+
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>تكريم الخريجين</h4>
+                        <p>تسليم الشهادات للدفعة الأولى من خريجي بيتك</p>
+                    </div>
+                </li>
+
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>تكريم المعلمين</h4>
+                        <p>تقدير معلمي بيتك في التربية الثانية</p>
+                    </div>
+                </li>
+
+                <li class="agenda-item">
+                    <div class="agenda-number"></div>
+                    <div class="agenda-content">
+                        <h4>جلسة حوارية</h4>
+                        <p>أسئلة وأجوبة مع فريق التطوير</p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Closing Section -->
+        <section class="closing animate-on-scroll">
+            <div class="closing-content">
+                <h3>إدارة مدرسة عكرمة</h3>
+                <h4>بيتك — الأعمال وتكنولوجيا المعلومات</h4>
+
+                <div class="ornament">❖ ❖ ❖</div>
+
+                <p class="closing-message">
+                    <span class="highlight">يسعدنا ويشرفنا حضوركم الكريم</span>
+                    <br>
+                    نرجو التأكيد على الحضور
+                </p>
+            </div>
+        </section>
+
+        <!-- RSVP Form Section -->
+        <section class="rsvp-section animate-on-scroll">
+            <h2 class="rsvp-title">
+                <i class="fas fa-envelope-open-text" style="color: var(--gold-color);"></i>
+                تأكيد الحضور
+            </h2>
+            <p class="rsvp-subtitle">يرجى تعبئة النموذج أدناه لتأكيد حضوركم</p>
+
+            <!-- 
+                ============================================
+                ⚠️ هام: ضع رابط Formspree الخاص بك هنا
+                Replace YOUR_FORM_ID with your actual Formspree form ID
+                Sign up at: https://formspree.io to get your form ID
+                Example: action="https://formspree.io/f/abcdwxyz"
+                ============================================
+            -->
+            <form action="https://formspree.io/f/xqenzpjd" method="POST" id="rsvpForm">
+                
+                <div class="form-group">
+                    <label for="fullName">
+                        <i class="fas fa-user"></i>
+                        الاسم الكريم
+                    </label>
+                    <input 
+                        type="text" 
+                        id="fullName" 
+                        name="full_name" 
+                        placeholder="أدخل اسمك الكامل" 
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <i class="fas fa-check-circle"></i>
+                        هل ستتمكن من الحضور؟
+                    </label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="attending" name="attendance" value="قادم" required>
+                            <label for="attending">
+                                <i class="fas fa-circle-check"></i>
+                                قادم
+                            </label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="notAttending" name="attendance" value="أعتذر عن الحضور" required>
+                            <label for="notAttending">
+                                <i class="fas fa-circle-xmark"></i>
+                                أعتذر عن الحضور
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-button">
+                    <i class="fas fa-paper-plane"></i>
+                    إرسال التأكيد
+                </button>
+
+                <div class="success-message" id="successMsg">
+                    <i class="fas fa-check-circle"></i>
+                    شكراً لك! تم إرسال تأكيدك بنجاح.
+                </div>
+            </form>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer animate-on-scroll">
+            <p>
+                <i class="fas fa-school" style="color: var(--gold-color);"></i>
+                مدرسة عكرمة <span class="heart">♥</span> برنامج بيتك
+            </p>
+        </footer>
+
+    </div>
+
+    <script>
+        // ============================
+        // SCROLL ANIMATIONS (Fade-in)
+        // ============================
+        const animatedElements = document.querySelectorAll('.animate-on-scroll, .section-card, .closing, .rsvp-section, .hero, .bismillah, .footer');
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 80);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        animatedElements.forEach(el => {
+            // Initial state
+            if (!el.classList.contains('visible')) {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(40px)';
+                el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            }
+            observer.observe(el);
+        });
+
+        // Add visible class effect
+        const style = document.createElement('style');
+        style.textContent = `
+            .visible {
+                opacity: 1 !important;
+                transform: translateY(0) !important;
+            }
+        `;
+        document.head.appendChild(style);
+
+        // ============================
+        // RSVP FORM HANDLING
+        // ============================
+        const form = document.getElementById('rsvpForm');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(form);
+            const submitBtn = form.querySelector('.submit-button');
+            const originalBtnHTML = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الإرسال...';
+            submitBtn.disabled = true;
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                });
+
+                if (response.ok) {
+                    successMsg.classList.add('show');
+                    form.reset();
+                    submitBtn.innerHTML = '<i class="fas fa-check"></i> تم الإرسال بنجاح';
+                    setTimeout(() => {
+                        submitBtn.innerHTML = originalBtnHTML;
+                        submitBtn.disabled = false;
+                        successMsg.classList.remove('show');
+                    }, 4000);
+                } else {
+                    throw new Error('فشل الإرسال');
+                }
+            } catch (error) {
+                submitBtn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> حدث خطأ، حاول مجدداً';
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalBtnHTML;
+                    submitBtn.disabled = false;
+                }, 3000);
+            }
+        });
+
+        // ============================
+        // MAP BUTTON (Placeholder)
+        // ============================
+        document.getElementById('mapBtn').addEventListener('click', (e) => {
+            const href = e.currentTarget.getAttribute('href');
+            if (href === '#') {
+                e.preventDefault();
+                alert('⚠️ يرجى إضافة رابط خرائط جوجل في كود HTML\nابحث عن "Replace # with your Google Maps URL"');
+            }
+        });
+    </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
